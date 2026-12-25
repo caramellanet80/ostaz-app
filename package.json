@@ -1,0 +1,7 @@
+{
+  "name": "ostaz-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "أستاذ كود — بوت تيليجرام وموقع على Vercel",
+  "engines": { "node": ">=18" }
+}
